@@ -1,0 +1,8 @@
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\bin\Debug\BibliotecaPersonal.exe.config
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\bin\Debug\BibliotecaPersonal.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\bin\Debug\BibliotecaPersonal.pdb
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\obj\Debug\BibliotecaPersonal.csproj.AssemblyReference.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\obj\Debug\BibliotecaPersonal.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\obj\Debug\BibliotecaPersonal.exe
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\obj\Debug\BibliotecaPersonal.pdb
+C:\Users\USUARIO\OneDrive\Documentos\1. Personales\1. C#\Personal\BibliotecaPersonal\BibliotecaPersonal\obj\Debug\BibliotecaPersonal.exe.config

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\1. C#\\Personal\\BibliotecaPersonal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9347BAB3-EC44-4F98-9B07-F657D79F58D9}|BibliotecaPersonal\\BibliotecaPersonal.csproj|c:\\users\\usuario\\onedrive\\documentos\\1. personales\\1. c#\\personal\\bibliotecapersonal\\bibliotecapersonal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9347BAB3-EC44-4F98-9B07-F657D79F58D9}|BibliotecaPersonal\\BibliotecaPersonal.csproj|solutionrelative:bibliotecapersonal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\1. C#\\Personal\\BibliotecaPersonal\\BibliotecaPersonal\\Program.cs",
+              "RelativeDocumentMoniker": "BibliotecaPersonal\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\OneDrive\\Documentos\\1. Personales\\1. C#\\Personal\\BibliotecaPersonal\\BibliotecaPersonal\\Program.cs",
+              "RelativeToolTip": "BibliotecaPersonal\\Program.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwEoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T02:13:10.629Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
